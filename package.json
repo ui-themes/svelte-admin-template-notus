@@ -1,16 +1,16 @@
 {
-  "name": "tailwind-webapp-svelte",
+  "name": "notus-svelte",
   "version": "1.0.0",
-  "homepage": "https://demos.creative-tim.com/tailwind-webapp-svelte/",
-  "description": "Tailwind WebApp Svelte - A free Tailwind CSS and Svelte WebApp template by Creative Tim.",
-  "repository": "https://github.com/creativetimofficial/tailwind-webapp-svelte",
+  "homepage": "https://demos.creative-tim.com/notus-svelte/",
+  "description": "Notus Svelte - A free Tailwind CSS and Svelte UI Kit and Admin by Creative Tim.",
+  "repository": "https://github.com/creativetimofficial/notus-svelte",
   "license": "MIT",
   "scripts": {
-    "build": "rollup -c",
-    "dev": "rollup -c -w",
-    "start": "sirv public -s",
-    "build:tailwind": "tailwind build public/assets/styles/index.css -o public/assets/styles/tailwind.css",
-    "build:fontawesome": "mkdir -p public/assets/vendor/@fortawesome/fontawesome-free/webfonts && mkdir -p public/assets/vendor/@fortawesome/fontawesome-free/css && cp -a ./node_modules/@fortawesome/fontawesome-free/webfonts public/assets/vendor/@fortawesome/fontawesome-free/ && cp ./node_modules/@fortawesome/fontawesome-free/css/all.min.css public/assets/vendor/@fortawesome/fontawesome-free/css/all.min.css",
+    "build": "node init && rollup -c",
+    "dev": "node init && rollup -c -w",
+    "start": "node init && sirv public -s",
+    "build:tailwind": "node init && tailwind build public/assets/styles/index.css -o public/assets/styles/tailwind.css",
+    "build:fontawesome": "node init && mkdir -p public/assets/vendor/@fortawesome/fontawesome-free/webfonts && mkdir -p public/assets/vendor/@fortawesome/fontawesome-free/css && cp -a ./node_modules/@fortawesome/fontawesome-free/webfonts public/assets/vendor/@fortawesome/fontawesome-free/ && cp ./node_modules/@fortawesome/fontawesome-free/css/all.min.css public/assets/vendor/@fortawesome/fontawesome-free/css/all.min.css",
     "install:clean": "rm -rf node_modules/ && rm -rf package-lock.json && rm -rf public/build && npm install && npm run build:tailwind && npm run build:fontawesome && npm run dev"
   },
   "devDependencies": {
